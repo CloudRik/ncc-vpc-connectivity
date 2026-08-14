@@ -19,4 +19,4 @@
 Open **Google Cloud Shell** in your active lab session and run the following command:
 
 ```bash
-bash <(curl -s [https://raw.githubusercontent.com/CloudRik/ncc-vpc-connectivity/main/gsp1145.sh](https://raw.githubusercontent.com/CloudRik/ncc-vpc-connectivity/main/gsp1145.sh))
+curl -LO https://raw.githubusercontent.com/CloudRik/ncc-vpc-connectivity/main/gsp1145.sh && chmod +x gsp1145.sh && ./gsp1145.sh
